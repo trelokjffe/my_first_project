@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфолио | Твое Имя</title>
+    <style>
+        /* --- СБРОС НАСТРОЕК И ШРИФТЫ --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0f172a; /* Глубокий темно-синий фон */
+            color: #e2e8f0; /* Светло-серый текст */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* --- ШАПКА САЙТА --- */
+        header {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #38bdf8, #818cf8); /* Градиентный текст */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+
+        /* --- КНОПКИ --- */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #818cf8;
+            transform: translateY(-3px); /* Кнопка подпрыгивает */
+        }
+
+        /* --- СЕКЦИИ (БЛОКИ) --- */
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 10px;
+        }
+
+        /* --- БЛОК "ОБО МНЕ" --- */
+        .about-text {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            max-width: 800px;
+        }
+
+        /* --- БЛОК "НАВЫКИ" (КАРТОЧКИ) --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background-color: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px); /* Карточка приподнимается при наведении */
+            border-color: #38bdf8;
+        }
+
+        .skill-card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        /* --- ПОДВАЛ (КОНТАКТЫ) --- */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #020617;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header>
+        <h1>Ксения</h1>
+        <p class="subtitle">Frontend-разработчик | Создаю крутые веб-интерфейсы</p>
+        <a href="https://t.me/KsyushaYeah" target="_blank" class="btn">Связаться со мной</a>
+    </header>
+
+    <!-- ОБО МНЕ -->
+    <section>
+        <h2>Обо мне</h2>
+        <p class="about-text">
+            Привет! Я начинающий веб-разработчик. Мне нравится превращать идеи в красивые и удобные сайты. 
+            Сейчас я активно изучаю HTML, CSS и JavaScript, чтобы создавать современные веб-приложения. 
+            Открыт(а) к интересным проектам и стажировкам.
+        </p>
+    </section>
+
+    <!-- НАВЫКИ -->
+    <section>
+        <h2>Мои навыки</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>HTML5</h3>
+                <p>Семантическая верстка, структура страниц.</p>
+            </div>
+            <div class="skill-card">
+                <h3>CSS3</h3>
+                <p>Flexbox, Grid, анимации, адаптивный дизайн.</p>
+            </div>
+            <div class="skill-card">
+                <h3>JavaScript</h3>

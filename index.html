@@ -110,7 +110,47 @@
     <p style="margin-top: 20px;">&copy; 2026 Ксения. Все права защищены.</p>
 </footer>
         }
-    </style>
+    </style> 
+    /* --- МОИ ПРОЕКТЫ --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.project-card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.project-link {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
 </head>
 <body>
 
@@ -145,3 +185,14 @@
             </div>
             <div class="skill-card">
                 <h3>JavaScript</h3>
+<!-- МОИ ПРОЕКТЫ -->
+<section>
+    <h2>Мои проекты</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <h3>Сайт-портфолио</h3>
+            <p>Мой первый проект в интернете. Создан с нуля на HTML и CSS, загружен на GitHub Pages.</p>
+            <a href="https://trelokjfe.github.io/my_first_project/" target="_blank" class="project-link">Посмотреть →</a>
+        </div>
+    </div>
+</section>

@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Портфолио | Твое Имя</title>
+    <title>Портфолио | Ксения</title>
     <style>
         /* --- СБРОС НАСТРОЕК И ШРИФТЫ --- */
         * {
@@ -12,8 +12,8 @@
         }
 
         body {
-            background-color: #0f172a; /* Глубокий темно-синий фон */
-            color: #e2e8f0; /* Светло-серый текст */
+            background-color: #0f172a;
+            color: #e2e8f0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
         }
@@ -28,7 +28,7 @@
         h1 {
             font-size: 3.5rem;
             margin-bottom: 10px;
-            background: linear-gradient(90deg, #38bdf8, #818cf8); /* Градиентный текст */
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -39,7 +39,6 @@
             margin-bottom: 30px;
         }
 
-        /* --- КНОПКИ --- */
         .btn {
             display: inline-block;
             padding: 12px 30px;
@@ -53,10 +52,10 @@
 
         .btn:hover {
             background-color: #818cf8;
-            transform: translateY(-3px); /* Кнопка подпрыгивает */
+            transform: translateY(-3px);
         }
 
-        /* --- СЕКЦИИ (БЛОКИ) --- */
+        /* --- СЕКЦИИ --- */
         section {
             padding: 80px 20px;
             max-width: 1000px;
@@ -70,14 +69,13 @@
             padding-bottom: 10px;
         }
 
-        /* --- БЛОК "ОБО МНЕ" --- */
         .about-text {
             font-size: 1.1rem;
             color: #cbd5e1;
             max-width: 800px;
         }
 
-        /* --- БЛОК "НАВЫКИ" (КАРТОЧКИ) --- */
+        /* --- НАВЫКИ --- */
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -93,7 +91,7 @@
         }
 
         .skill-card:hover {
-            transform: translateY(-5px); /* Карточка приподнимается при наведении */
+            transform: translateY(-5px);
             border-color: #38bdf8;
         }
 
@@ -102,15 +100,59 @@
             margin-bottom: 10px;
         }
 
-        /* --- ПОДВАЛ (КОНТАКТЫ) --- */
-        <footer id="contacts">
-    <h2>Контакты</h2>
-    <p>Telegram: <a href="https://t.me/KsyushaYeah" target="_blank" style="color: #38bdf8;">@KsyushaYeah</a></p>
-    <p>GitHub: <a href="https://github.com/trelokjfe" target="_blank" style="color: #38bdf8;">github.com/trelokjfe</a></p>
-    <p style="margin-top: 20px;">&copy; 2026 Ксения. Все права защищены.</p>
-</footer>
+        /* --- МОИ ПРОЕКТЫ --- */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
         }
-   
+
+        .project-card {
+            background-color: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .project-card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: #cbd5e1;
+            margin-bottom: 15px;
+        }
+
+        .project-link {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        /* --- ПОДВАЛ --- */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #020617;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
     <!-- ШАПКА -->
     <header>
         <h1>Ксения</h1>
@@ -122,34 +164,4 @@
     <section>
         <h2>Обо мне</h2>
         <p class="about-text">
-            Привет! Я начинающий веб-разработчик. Мне нравится превращать идеи в красивые и удобные сайты. 
-            Сейчас я активно изучаю HTML, CSS и JavaScript, чтобы создавать современные веб-приложения. 
-            Открыт(а) к интересным проектам и стажировкам.
-        </p>
-    </section>
-
-    <!-- НАВЫКИ -->
-    <section>
-        <h2>Мои навыки</h2>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <h3>HTML5</h3>
-                <p>Семантическая верстка, структура страниц.</p>
-            </div>
-            <div class="skill-card">
-                <h3>CSS3</h3>
-                <p>Flexbox, Grid, анимации, адаптивный дизайн.</p>
-            </div>
-            <div class="skill-card">
-                <h3>JavaScript</h3>
-<!-- МОИ ПРОЕКТЫ -->
-<section>
-    <h2>Мои проекты</h2>
-    <div class="projects-grid">
-        <div class="project-card">
-            <h3>Сайт-портфолио</h3>
-            <p>Мой первый проект в интернете. Создан с нуля на HTML и CSS, загружен на GitHub Pages.</p>
-            <a href="https://trelokjfe.github.io/my_first_project/" target="_blank" class="project-link">Посмотреть →</a>
-        </div>
-    </div>
-</section>
+            Привет! Я
